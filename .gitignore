@@ -146,3 +146,6 @@ dist
 
 ./libs/common/src/firebase/firebase.json
 **/libs/common/src/firebase/firebase.json
+
+./package-lock.json
+**/package-lock.json
